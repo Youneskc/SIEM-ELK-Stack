@@ -1,0 +1,26 @@
+# Logs
+logs/*.log
+*.log
+
+# Docker volumes
+es_data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Temporary files
+*.tmp
+*.temp

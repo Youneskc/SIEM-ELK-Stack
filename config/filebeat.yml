@@ -1,0 +1,12 @@
+filebeat.inputs:
+  - type: log
+    enabled: true
+    paths:
+      - /logs/*.log
+    fields:
+      type: syslog
+    fields_under_root: true
+
+output.logstash:
+  hosts: ["logstash:5044"]
+logging.level: info
